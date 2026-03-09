@@ -1,0 +1,13 @@
+name: facto-arm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pybullet
+  - pytest
+  - pip
+  - pip:
+      - rich
